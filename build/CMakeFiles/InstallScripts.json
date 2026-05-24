@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp/build/cmake_install.cmake",
+		"C:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp/build/_deps/ftxui-build/cmake_install.cmake",
+		"C:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp/build/_deps/ftxui-build/examples/cmake_install.cmake",
+		"C:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp/build/_deps/ftxui-build/doc/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,10 @@
+^C:\USERS\MATTEO\DOCUMENTEN\CODINSTUFF\C++ PROJECTS\LEARNCPP\BUILD\CMAKEFILES\4015D5E6DF1E11FD7070362EF5AF5394\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp" "-BC:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/Matteo/Documenten/CodinStuff/C++ projects/Learncpp/build/Learncpp.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

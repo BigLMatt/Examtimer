@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Learncpp.dir\\Debug\\main.obj",
+            "outputs": [
+                "C:\\Users\\Matteo\\Documenten\\CodinStuff\\C++ projects\\Learncpp\\build\\Learncpp.dir\\Debug\\vc143.pdb",
+                "Learncpp.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}

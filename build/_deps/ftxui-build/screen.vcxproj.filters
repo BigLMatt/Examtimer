@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\box.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\color.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\color_info.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\screen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\string.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\terminal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\include\ftxui\screen\box.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\include\ftxui\screen\color.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\include\ftxui\screen\color_info.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\include\ftxui\screen\screen.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\include\ftxui\screen\string.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\src\ftxui\screen\util.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Matteo\Documenten\CodinStuff\C++ projects\Learncpp\build\_deps\ftxui-src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{05AA8F94-325F-3C32-90A0-D04D14CCB28C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{56B126CD-5D78-3631-AC9F-24524B20F728}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

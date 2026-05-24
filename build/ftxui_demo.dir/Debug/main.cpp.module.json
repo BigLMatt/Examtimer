@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "ftxui_demo.dir\\Debug\\main.obj",
+            "outputs": [
+                "C:\\Users\\Matteo\\Documenten\\CodinStuff\\C++ projects\\Learncpp\\build\\ftxui_demo.dir\\Debug\\vc143.pdb",
+                "ftxui_demo.dir\\Debug\\"
+            ],
+            "requires": []
+        }
+    ]
+}
